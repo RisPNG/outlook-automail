@@ -42,7 +42,7 @@ Check the folder status and run history. If Outlook or the share is unavailable,
 
 A message in **Outbox** is still waiting. If a run needs review, check the original account's Outbox and Sent Items. Use **Confirm sent** only after verifying the email was sent. It archives files without sending again. Timeouts and later delivery failures do not trigger automatic resends. Sent Items does not guarantee delivery to every recipient.
 
-Keep `config.yml` and `.automail` with the shared documents. Do not delete history or replace recorded files to force a retry. See the [developer and troubleshooting guide](dev/README.md) for recovery details.
+Keep `config.yml` and `.automail` with the shared documents. Do not delete history or replace recorded files to force a retry. See the [developer and troubleshooting guide](docs/development.md) for recovery details.
 
 ## Updates
 
@@ -51,3 +51,7 @@ The installed app downloads updates automatically and installs them when it is i
 Update every PC that watches a shared folder before using automatic message splitting. Once a folder has split-message history, keep all its PCs on a compatible version and do not downgrade its shared settings.
 
 To remove the app, use Windows **Installed apps**. Shared documents, settings, photos, and send history stay on the shared folder.
+
+## License
+
+The original Outlook Automail source code and scripts are available under the [BSD Zero Clause License](LICENSE).
