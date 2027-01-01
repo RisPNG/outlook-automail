@@ -20,14 +20,14 @@ If you previously used an extracted ZIP, close that copy and install Setup once 
 
 ## Build and run
 
-Install [mise](https://mise.jdx.dev/), then run these commands from the project directory:
+Install [mise](https://mise.jdx.dev/) and activate it in your shell. Run the commands below in the project folder. If `dotnet` uses the system SDK, prefix the last command with `mise exec --`.
 
 ```powershell
 mise trust
 mise install
 mise run build
 mise run test
-mise exec -- dotnet run --project src/OutlookAutomail/OutlookAutomail.csproj
+dotnet run --project src/OutlookAutomail/OutlookAutomail.csproj
 ```
 
 The SDK version is pinned in [mise.toml](../mise.toml) and [global.json](../global.json). NuGet versions are centralised in [Directory.Packages.props](../Directory.Packages.props), resolved dependencies are locked, and the Velopack CLI is pinned in [.config/dotnet-tools.json](../.config/dotnet-tools.json).
